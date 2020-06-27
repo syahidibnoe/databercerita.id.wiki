@@ -1,7 +1,7 @@
 # DataBercerita
 <p align="justify"> &nbsp;&nbsp;&nbsp; DataBercerita merupakan aplikasi galeri berbasis web yang berisi kumpulan visualisasi data dinamis. Saat ini, aplikasi dapat diakses melauli tautan [DataBercerita](syahidibnoe.github.io/databercerita.id). Implementasi visualisasi data dinamis pada DataBercerita disajikan dalam bentuk narasi cerita. Ada dua cerita yang sudah tersedia pada DataBercerita dan dapat diakses pada menu galeri. Kedua cerita ini menerapkan teknik visualisasi data naratif dan interaktif. Kedua cerita menggunakan data SUSENAS Modul Hansos 2017.</p>
 
-![bekgron](https://github.com/syahidibnoe/databercerita.id/blob/master/img/bekgronn5.jpg)
+![bekgron](https://github.com/syahidibnoe/databercerita.id/blob/master/img/galeri.png)
 
 ---
 
