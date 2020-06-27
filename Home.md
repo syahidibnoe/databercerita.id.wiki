@@ -22,3 +22,5 @@
 ![grafik2](https://github.com/syahidibnoe/databercerita.id/blob/master/img/grafik2.PNG)
 
 ---
+
+<p align="center"> *** <b>Copyright 2020 © Politeknik Statistika STIS</b> *** </p>
